@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA | Innovators of Advanced Vehicle Systems</title>
+<meta name="claude:search" content="Bilingual Persian and English website for NOVA, a driver-assistance (ADAS) software company. Interactive 3D concept car you can rotate, with radar, camera, lidar and ultrasonic sensor fields, a scroll story through four systems, a live adaptive cruise control and emergency braking simulation, and rendered product images. وب‌سایت دوزبانهٔ شرکت نرم‌افزار کمک‌راننده.">
+<meta name="description" content="NOVA designs, implements and road-tests driver-assistance (ADAS) algorithms for automakers and suppliers.">
+<meta name="theme-color" content="#0F1720">
+<meta name="nova-car" content="../assets/3d/car.glb">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="alternate" hreflang="fa" href="../index.html">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="logo" href="index.html"><img src="../assets/img/logo-mark.png" width="480" height="149" alt="NOVA, Innovators of Advanced Vehicle Systems"></a>
+  <nav class="nav" aria-label="Menu">
+    <a href="services.html">Services</a><a href="approach.html">Approach</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    <a class="lang" href="../index.html" lang="fa" hreflang="fa">فارسی</a>
+    <a class="btn btn-line" href="contact.html">Request a technical meeting</a>
+    <details class="menu"><summary aria-label="Menu"><span></span></summary><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="services.html">Services</a></li><li><a href="approach.html">Approach</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a class="btn btn-solid" href="contact.html">Request a technical meeting</a></li></ul></details>
+  </nav>
+</div></header>
+<main id="main">
+<section class="stage" data-stage aria-label="Software that understands the road">
+  <div class="stage-sticky">
+    <div class="stage-canvas"></div>
+    <div class="stage-shade"></div>
+    <div class="spots"><button class="spot" type="button" data-hotspot="radar" aria-label="Long-range radar"><i></i><span>Long-range radar</span></button><button class="spot" type="button" data-hotspot="camera" aria-label="Front camera"><i></i><span>Front camera</span></button><button class="spot" type="button" data-hotspot="corner" aria-label="Corner radar"><i></i><span>Corner radar</span></button><button class="spot" type="button" data-hotspot="lidar" aria-label="Lidar"><i></i><span>Lidar</span></button><button class="spot" type="button" data-hotspot="sonic" aria-label="Ultrasonic"><i></i><span>Ultrasonic</span></button></div>
+    <p class="stage-loading" aria-hidden="true">Preparing the car…</p>
+  </div>
+  <div class="stage-content">
+    <div class="stage-hero" data-preset="hero">
+      <div class="wrap"><div class="copy card">
+        <h1>Software that understands the road</h1>
+        <p class="lede">NOVA designs driver-assistance algorithms for automakers and suppliers, implements them on vehicle hardware and tests them on the road.</p>
+        <div class="actions"><a class="btn btn-solid" href="contact.html">Request a technical meeting</a><a class="textlink" href="#sim">Try it yourself</a></div>
+      </div></div>
+      <div class="wrap hero-foot">
+        <div class="chips" role="group" aria-label="Sensor layers"><button class="chip" type="button" data-layer="radar" aria-pressed="false"><i></i>Long-range radar</button><button class="chip" type="button" data-layer="camera" aria-pressed="false"><i></i>Front camera</button><button class="chip" type="button" data-layer="corner" aria-pressed="false"><i></i>Corner radar</button><button class="chip" type="button" data-layer="lidar" aria-pressed="false"><i></i>Lidar</button><button class="chip" type="button" data-layer="sonic" aria-pressed="false"><i></i>Ultrasonic</button></div>
+        <p class="hint"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16M4 12l3-3M4 12l3 3M20 12l-3-3M20 12l-3 3"/></svg>Drag to turn the car. Tap a sensor to see its field on its own.</p>
+      </div>
+    </div>
+    <div class="step" data-preset="acc"><div class="wrap"><div class="card">
+  <p class="k"><i></i>System 1 of 4</p><h2>Adaptive cruise control with stop &amp; go</h2><p>Matches speed and distance to the car ahead; in heavy traffic it comes to a full stop and pulls away again.</p>
+  <div class="legend"><span><b style="background:#4FD1C5"></b>Radar field</span><span><b style="background:#F2B544"></b>Target vehicle</span></div><ul><li>Longitudinal controller with stop &amp; go</li><li>Target selection from radar data</li><li>Calibration parameters for your vehicle</li></ul>
+  <a class="textlink" href="services.html#acc">About this system</a></div></div></div><div class="step" data-preset="lka"><div class="wrap"><div class="card">
+  <p class="k"><i></i>System 2 of 4</p><h2>Lane keeping</h2><p>Detects lane markings with a camera and keeps the car between them with gentle steering corrections.</p>
+  <div class="legend"><span><b style="background:#D8E6F2"></b>Camera field</span><span><b style="background:#4FD1C5"></b>Detected lane</span></div><ul><li>Lane detection from camera images</li><li>Lateral controller with smooth corrections</li><li>Handover logic when the driver takes the wheel</li></ul>
+  <a class="textlink" href="services.html#lka">About this system</a></div></div></div><div class="step" data-preset="aeb"><div class="wrap"><div class="card">
+  <p class="k"><i></i>System 3 of 4</p><h2>Automatic emergency braking</h2><p>Spots collision risk early, warns the driver and brakes on its own if there is no response.</p>
+  <div class="legend"><span><b style="background:#FF5A5F"></b>Obstacle in path</span><span><b style="background:#4FD1C5"></b>Radar and camera</span></div><ul><li>Risk assessment from time to collision</li><li>Staged warning with partial or full braking</li><li>Test report for every scenario</li></ul>
+  <a class="textlink" href="services.html#aeb">About this system</a></div></div></div><div class="step" data-preset="fusion"><div class="wrap"><div class="card">
+  <p class="k"><i></i>System 4 of 4</p><h2>Sensor fusion</h2><p>Turns radar and camera data into one reliable picture of the car's surroundings for the other systems to act on.</p>
+  <div class="legend"><span><b style="background:#4FD1C5"></b>All sensor coverage</span><span><b style="background:#F2B544"></b>Tracked objects</span></div><ul><li>Object tracking that combines radar and camera</li><li>Object list with a defined interface</li><li>Sensor health monitoring</li></ul>
+  <a class="textlink" href="services.html#fus">About this system</a></div></div></div>
+  </div>
+</section>
+<section class="sim" id="sim" data-sim data-text="{&quot;car&quot;: &quot;Car&quot;, &quot;truck&quot;: &quot;Truck&quot;, &quot;target&quot;: &quot;Target&quot;, &quot;m&quot;: &quot;m&quot;, &quot;gapOut&quot;: &quot;{t} s, about {m} m at 100 km/h&quot;, &quot;state&quot;: {&quot;acc&quot;: &quot;Adaptive cruise control active&quot;, &quot;warn&quot;: &quot;Warning: collision risk&quot;, &quot;aeb&quot;: &quot;Automatic emergency braking&quot;}}" aria-labelledby="sim-h">
+  <div class="sim-view">
+    <div class="sim-canvas"></div><div class="sim-labels" aria-hidden="true"></div>
+    <div class="wrap sim-top">
+      <h2 id="sim-h">Try it yourself</h2><p class="sub">A simplified version of adaptive cruise control with collision warning and emergency braking. Set the time gap, then make the car ahead brake hard.</p>
+      <p class="sim-status" data-state="acc" role="status">Adaptive cruise control active</p>
+    </div>
+  </div>
+  <div class="sim-panel"><div class="wrap">
+    <dl class="sim-hud"><div><dt>Speed</dt><dd><span class="num" data-hud="speed">–</span><small>km/h</small></dd></div><div><dt>Time gap</dt><dd><span class="num" data-hud="gap">–</span><small>s</small></dd></div><div><dt>Time to collision</dt><dd><span class="num" data-hud="ttc">–</span><small>s</small></dd></div><div><dt>Tracked objects</dt><dd><span class="num" data-hud="objs">–</span></dd></div></dl>
+    <div class="sim-ctrl"><label for="gap">Chosen time gap <output id="gapOut" for="gap"></output></label>
+      <input type="range" id="gap" min="1" max="2.5" step="0.1" value="1.8"></div>
+    <button class="btn btn-alert" type="button" id="brake">Brake the car ahead hard</button>
+  </div></div>
+</section>
+<section class="band layer" aria-labelledby="proc-h"><div class="wrap">
+  <div class="band-head"><h2 id="proc-h">From requirements to the road</h2><p class="sub">Every project goes through the same four stages, and we review the result together at the end of each one.</p></div>
+  <div class="stepper"><div role="tablist" aria-orientation="vertical"><button role="tab" id="hst1" aria-controls="hsp1" aria-selected="true" tabindex="0"><span class="n">1</span><span class="t">Requirements and scenarios</span><span class="d">Stage 1</span></button><button role="tab" id="hst2" aria-controls="hsp2" aria-selected="false" tabindex="-1"><span class="n">2</span><span class="t">Modelling and simulation</span><span class="d">Stage 2</span></button><button role="tab" id="hst3" aria-controls="hsp3" aria-selected="false" tabindex="-1"><span class="n">3</span><span class="t">Hardware in the loop</span><span class="d">Stage 3</span></button><button role="tab" id="hst4" aria-controls="hsp4" aria-selected="false" tabindex="-1"><span class="n">4</span><span class="t">Road testing and handover</span><span class="d">Stage 4</span></button></div><div><div class="stage-panel" role="tabpanel" id="hsp1" aria-labelledby="hst1"><img src="../assets/img/still-fusion.webp" srcset="../assets/img/still-fusion-960.webp 960w, ../assets/img/still-fusion.webp 1920w" sizes="(min-width:1000px) 58vw, 100vw" width="1920" height="1080" alt="The NOVA car from above with full sensor coverage and tracked objects" loading="lazy" decoding="async"><div class="over"><h3>Requirements and scenarios</h3><p>We define how the system should behave, using your driving scenarios and vehicle constraints.</p><p class="out"><b>Stage output:</b> Requirements document and test scenario catalogue</p></div></div><div class="stage-panel" role="tabpanel" id="hsp2" aria-labelledby="hst2" hidden><img src="../assets/img/still-lka.webp" srcset="../assets/img/still-lka-960.webp 960w, ../assets/img/still-lka.webp 1920w" sizes="(min-width:1000px) 58vw, 100vw" width="1920" height="1080" alt="Front camera field and detected lane lines" loading="lazy" decoding="async"><div class="over"><h3>Modelling and simulation</h3><p>We design the controller and test it in simulated scenarios, edge cases included.</p><p class="out"><b>Stage output:</b> Controller model and simulation results</p></div></div><div class="stage-panel" role="tabpanel" id="hsp3" aria-labelledby="hst3" hidden><img src="../assets/img/still-front.webp" srcset="../assets/img/still-front-960.webp 960w, ../assets/img/still-front.webp 1920w" sizes="(min-width:1000px) 58vw, 100vw" width="1920" height="1080" alt="Front view with radar field and ultrasonic sensors" loading="lazy" decoding="async"><div class="over"><h3>Hardware in the loop</h3><p>We run the code on a real ECU with simulated sensors and vehicle.</p><p class="out"><b>Stage output:</b> Code running on the ECU and a HIL test report</p></div></div><div class="stage-panel" role="tabpanel" id="hsp4" aria-labelledby="hst4" hidden><img src="../assets/img/still-rear.webp" srcset="../assets/img/still-rear-960.webp 960w, ../assets/img/still-rear.webp 1920w" sizes="(min-width:1000px) 58vw, 100vw" width="1920" height="1080" alt="Rear view with lidar points on the road" loading="lazy" decoding="async"><div class="over"><h3>Road testing and handover</h3><p>We calibrate the system on the vehicle and hand over code, test data and documentation.</p><p class="out"><b>Stage output:</b> Calibrated system and the full handover package</p></div></div></div></div>
+</div></section>
+<section class="band" aria-labelledby="give-h"><div class="wrap">
+  <div class="band-head"><h2 id="give-h">What you receive</h2><p class="sub">We don't hand over a black box. Everything we build for your vehicle goes to your team.</p></div>
+  <div class="give"><div><h3>Source code</h3><p>ECU-ready code, readable and documented.</p></div><div><h3>Models</h3><p>Controller and vehicle models for simulation and further work.</p></div><div><h3>Test data</h3><p>Simulation, HIL and road test results for every scenario.</p></div><div><h3>Documentation</h3><p>Requirements, design and a calibration guide.</p></div></div>
+</div></section>
+<section class="band cta" aria-labelledby="cta-h"><div class="wrap">
+  <div><h2 id="cta-h">Send us your vehicle scenario</h2><p class="sub">In a technical meeting we work out which system fits your vehicle and where the project should start.</p>
+  <div class="actions"><a class="btn btn-solid" href="contact.html">Request a technical meeting</a></div></div>
+  <dl class="facts">
+  <dt>Email</dt><dd><a href="mailto:basiri@aut.ac.ir" dir="ltr">basiri@aut.ac.ir</a></dd>
+  <dt>Phone</dt><dd><a href="tel:+982164543315" dir="ltr">(+98) 21 6454 3315</a></dd>
+  <dt>Address</dt><dd>Science and Technology Park, Amirkabir University of Technology (Tehran Polytechnic), Tehran, Iran</dd>
+</dl>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <img src="../assets/img/logo-lockup.png" width="720" height="301" alt="NOVA, Innovators of Advanced Vehicle Systems">
+  <nav aria-label="Menu"><a href="services.html">Services</a><a href="approach.html">Approach</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="../index.html" lang="fa" hreflang="fa">فارسی</a></nav>
+  <div class="legal"><span>© 2026 Innovators of Advanced Vehicle Systems</span><span>Registration no. 686904</span></div>
+  <p class="credit">3D car model: “Car Concept” by the Khronos Group, CC BY 4.0, based on a CC0 model by Unity Fan. Images on this site are rendered from this model.</p>
+</div></footer>
+<script src="../assets/js/nova.js" defer></script>
+</body>
+</html>
